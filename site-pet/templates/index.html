@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Shop</title>
+    <!-- Adicione esta linha abaixo (ajuste o caminho se o seu arquivo tiver outro nome) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="body-index">
+    <!-- CABEÇALHO DA PAGINA -->
+    <header>
+
+        <nav>
+            <!--BARRA DE NAVEGAÇÃO -->
+            <a href="/">Home</a>
+            <a href="/produtos">Produtos</a>
+            <a href="/servicos">Servicos</a>
+            <a href="/sobre">Sobre</a>
+
+        </nav>
+    </header>
+    <!--CONTEUDO DA PAGINA-->
+    <div>
+        <h1>Bem vindo ao nosso site!</h1>
+        <img src="../static/img/logo.jpg" alt="Logo do Pet Shop">
+        <p>Somos uma empresa que busca cuidar do seu pet!</p>
+        <p>Conheça nossos produtos e serviços.</p>
+    </div>
+
+    <!--RODAPÉ DA PAGINA -->
+    <footer>
+        <P>&copy;{{anoAtual}} - Todos os direitos reservados</P>
+    </footer>
+    
+</body>
+</html>
